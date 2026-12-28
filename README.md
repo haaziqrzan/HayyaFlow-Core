@@ -1,6 +1,6 @@
 # HayyaFlow Core
 
-A small, private TypeScript library for a very practical question. When should I leave to reach the mosque before the congregation starts?
+When should I leave to reach the mosque before the congregation starts? HayyaFlow Core is a TypeScript library that works backwards from iqamah to calculate when to set off.
 
 **19:30 iqamah − 5 minutes to settle in − 12 minutes walking = leave at 19:13.**
 
@@ -31,4 +31,4 @@ console.log(local(plan.leave, zone)) // { date: '2026-12-29', clock: '19:13' }
 
 Dates use YYYY-MM-DD, clocks use HH:mm and instants use Unix milliseconds. Coordinates are decimal degrees, east positive. Durations are whole minutes from 0 to 1440. Invalid inputs can throw RangeError.
 
-Read [timing assumptions](TIMING.md) before integrating. This is an early private build. No open-source licence has been granted.
+Read [timing assumptions](TIMING.md) before integrating. This is an early build. No open-source licence has been granted.
